@@ -14,7 +14,7 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Network
 - Http
-- Tcp/ip
+- TCP/IP
 
 ### Operating System
 - Ubuntu desktop
