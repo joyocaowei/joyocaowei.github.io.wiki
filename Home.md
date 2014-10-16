@@ -4,6 +4,8 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Programming-Languge
 - Linux shell
+- Java
+- Lisp(Scheme)
 
 ### Dev-Tools
 - Vim
@@ -15,3 +17,4 @@ Welcome to the joyocaowei.github.io wiki!
 - Tcp/ip
 
 ### Operating System
+- Ubuntu desktop
