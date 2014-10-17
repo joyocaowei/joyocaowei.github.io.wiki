@@ -4,8 +4,10 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Programming-Languge
 - Linux shell
+  - [Google's Shell Style Guide][1]
 - Java
 - Lisp(Scheme)
+- Python
 
 ### Dev-Tools
 - Vim
@@ -18,3 +20,6 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Operating System
 - Ubuntu desktop
+
+
+[1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
