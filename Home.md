@@ -13,6 +13,8 @@ Welcome to the joyocaowei.github.io wiki!
 - Vim
 - Sublime Text
 - IDEA
+- Git
+  - [Git 常用命令用法：程序员的场景][2]
 
 ### Network
 - Http
@@ -23,3 +25,4 @@ Welcome to the joyocaowei.github.io wiki!
 
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
+[2]: http://zhengkun.info/2014/10/09/git_usage.html
