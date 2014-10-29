@@ -27,5 +27,5 @@ Welcome to the joyocaowei.github.io wiki!
 
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
-[2]： http://deathking.github.io/yast-cn/
+[2]: http://deathking.github.io/yast-cn/
 [3]: http://zhengkun.info/2014/10/09/git_usage.html
