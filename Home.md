@@ -7,6 +7,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [Google's Shell Style Guide][1]
 - Java
 - Lisp(Scheme)
+  - [Yet Another Scheme Tutorial][2]
 - Python
 
 ### Dev-Tools
@@ -14,7 +15,8 @@ Welcome to the joyocaowei.github.io wiki!
 - Sublime Text
 - IDEA
 - Git
-  - [Git 常用命令用法：程序员的场景][2]
+  - [Git 常用命令用法：程序员的场景][3]
+  - [Pro Git 2nd](http://git-scm.com/book/en/v2)
 
 ### Network
 - Http
@@ -25,4 +27,5 @@ Welcome to the joyocaowei.github.io wiki!
 
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
-[2]: http://zhengkun.info/2014/10/09/git_usage.html
+[2]： http://deathking.github.io/yast-cn/
+[3]: http://zhengkun.info/2014/10/09/git_usage.html
