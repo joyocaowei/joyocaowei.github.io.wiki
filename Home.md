@@ -6,9 +6,11 @@ Welcome to the joyocaowei.github.io wiki!
 - Linux shell
   - [Google's Shell Style Guide][1]
 - Java
-- Lisp(Scheme)
+- Lisp
   - [Yet Another Scheme Tutorial][2]
+  - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
 - Python
+- C
 
 ### Dev-Tools
 - Vim
@@ -23,7 +25,7 @@ Welcome to the joyocaowei.github.io wiki!
 - TCP/IP
 
 ### Operating System
-- Ubuntu desktop
+- Ubuntu desktop 14.04
 
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
