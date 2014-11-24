@@ -9,19 +9,20 @@ Welcome to the joyocaowei.github.io wiki!
 - Lisp
   - [Yet Another Scheme Tutorial][2]
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
+  - [SICP](http://mitpress.mit.edu/sicp/)
 - Python
 - C
 
 ### Dev-Tools
 - Vim
-- Sublime Text
+- Sublime Text 3
 - IDEA
 - Git
   - [Git 常用命令用法：程序员的场景][3]
   - [Pro Git 2nd](http://git-scm.com/book/en/v2)
 
 ### Network
-- Http
+- HTTP
 - TCP/IP
 
 ### Operating System
