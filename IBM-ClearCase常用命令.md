@@ -36,9 +36,9 @@
 #### 最基本的操作
 *-nc means "No Comment"*
 
-`ct co -nc xxx`  检出文件xxx  
-`ct ci -nc xxx`  检入文件xxx  
-`ct lsco -r`  
+`ct co -nc xxx`  **检出文件xxx**  
+`ct ci -nc xxx`  **检入文件xxx**  
+`ct lsco -r`
 >List all checked out files recusivly looks in cueernt directory and sub directories.
 
 
