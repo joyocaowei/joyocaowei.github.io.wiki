@@ -1,6 +1,6 @@
 **以下命令全部基于ClearCase version 7.1.2.1(目前使用的版本)**
 
-[IBM官方文档地址](http://www-01.ibm.com/support/knowledgecenter/SSSH27_7.1.2/com.ibm.rational.clearcase.help.ic.doc/helpindex_clearcase.htm)
+[IBM官方文档地址](http://www-01.ibm.com/support/knowledgecenter/SSSH27_7.1.2/com.ibm.rational.clearcase.help.ic.doc/helpindex_clearcase.htm), 其中的Reference里面有所有的cleartool子命令
 
 
 打开文件$HOME/.cshrc, 增加一行`alias ct /usr/atria/bin/cleartool`, 之后可以使用ct替代cleartool
@@ -85,3 +85,7 @@ For example, `ct diffbl ct diffbl -versions gmr_etl_bsc_08.00_11_20_2014@/vobs/n
 #### Last but not the least
 
 请使用帮助命令(`ct help clearcase-command`)和帮助文档
+
+#### Reference
+
+http://www.yolinux.com/TUTORIALS/ClearcaseCommands.html
