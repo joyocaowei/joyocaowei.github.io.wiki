@@ -18,3 +18,14 @@ The following list summarizes the Boolean expressions that are supported. In the
 - BOOLEAN is not false
 
 Any of these can be combined using AND or OR.
+
+#### isvalid function   
+IsValid("decimal[10,4]",input.col)  
+input.col是一个varchar类型的值，如果它不是一个decimal，那么上面的函数返回0，否则函数返回1.  
+若input.col为"ad c", 那么IsValid("decimal[10,4]","ad c")为0;  
+若input.col为"1253.123", 那么IsValid("decimal[10,4]",input.col)为1，然后使用StringToDecimal (input.col), 得到值为1253.1230
+
+#### CHANGE CAPTURE Stage in Datastage
+
+参考文章：http://www.databaseetl.com/change-capture-stage-datastage/
+  
