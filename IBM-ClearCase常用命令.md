@@ -48,6 +48,7 @@
 
 `ct co -nc .`  **check out 当前的目录**  
 `ct mkelem -ci -nc newfile`  **Add file to Clearcase control**  
+`ct rm file`  **删除文件file**  
 `ct ci -nc .`  **check in 当前的目录**
 
 `ct mkdir new_dir`  **新增一个目录**
