@@ -44,19 +44,19 @@
 
 #### 新增目录和文件
 
-**注意新增文件和目录，先要 `check co` 父目录，添加成功后，再将父目录 `check in`**
+**注意新增文件和目录，先要 `check out` 父目录，添加成功后，再将父目录 `check in`**
 
-`ct co -nc .`  check out 当前的目录  
-`ct mkelem -ci -nc newfile`  Add file to Clearcase control  
-`ct ci -nc .`  check in 当前的目录
+`ct co -nc .`  **check out 当前的目录**  
+`ct mkelem -ci -nc newfile`  **Add file to Clearcase control**  
+`ct ci -nc .`  **check in 当前的目录**
 
-`ct mkdir new_dir`  新增一个目录
+`ct mkdir new_dir`  **新增一个目录**
 
 
 #### 放弃co某个文件
 
-`ct unco file`  保留当前所改动的文件(UN-Check-Out file. Cancel a checkout of a file)  
-`ct unco -rm file`  删除当前所改动的文件
+`ct unco file`  **保留当前所改动的文件(UN-Check-Out file. Cancel a checkout of a file)**  
+`ct unco -rm file`  **删除当前所改动的文件**
 
 
 #### 比较文件不同
@@ -64,7 +64,7 @@
 `ct diff -pred filename`
 >修改完代码后，想跟以前版本比较，看看有哪些改动(Clearcase diff between current file and predecessor)
 
-`ct lsvtree file`  查看版本历史(List all branches of specified file)
+`ct lsvtree file`  **查看版本历史(List all branches of specified file)**
 
 `ct diff file file@@/main/streamname/xx`
 >比较当前分支最新版本和指定分支最新版本的区别(基于lsvtree查找出来的历史版本)
