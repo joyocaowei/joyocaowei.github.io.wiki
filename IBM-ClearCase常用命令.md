@@ -79,7 +79,7 @@
 
 `ct diffbl -versions [baseline1] [baseline2]`
 
-For example, `ct diffbl ct diffbl -versions gmr_etl_bsc_08.00_11_20_2014@/vobs/nbos_pvob04 gmr_etl_bsc_08.00_11_27_2014@/vobs/nbos_pvob04`
+For example, `ct diffbl -versions gmr_etl_bsc_08.00_11_20_2014@/vobs/nbos_pvob04 gmr_etl_bsc_08.00_11_27_2014@/vobs/nbos_pvob04`
 
 
 #### Last but not the least
