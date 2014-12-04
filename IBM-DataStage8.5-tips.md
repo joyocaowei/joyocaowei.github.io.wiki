@@ -44,4 +44,6 @@ Any of these can be combined using AND or OR.
   >若input.col为"1253.123", 那么IsValid("decimal[10,4]",input.col)为1，然后使用StringToDecimal (input.col), 得到值为1253.1230
 
 reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
-  
+
+#### [Using a loop in a sequence](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.design.doc/topics/r_ddesref_Examples_of_Using_Loop_Stages.html)
+
