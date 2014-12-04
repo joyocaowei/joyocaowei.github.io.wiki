@@ -1,3 +1,6 @@
+#### summary
+[InfoSphere DataStage V8.5 的新特性](http://www.ibm.com/developerworks/cn/data/library/techarticle/dm-1107lul/)
+
 #### Filter stage where clause
 
 Supported Boolean expressions and operators
@@ -30,12 +33,15 @@ input.col是一个varchar类型的值，如果它不是一个decimal，那么上
 参考文章：http://www.databaseetl.com/change-capture-stage-datastage/
 
 #### Datastage Transformer
-##### STRING FUNCTIONS in Transformer
+- @ITERATION
+  >Transformer Iteration is only included in Datastage 8.5 and higher versions.  
+  >一个关于@ITERATION的例子: [Unleashing the Power in DataStage 8.5 - #1: Looping Transformer](https://www-304.ibm.com/connections/blogs/infosphere/entry/unlocking_the_power_in_datastage_8_5_1_looping_transformer65?lang=en_us)
+
 - Dcount
 
-  >This functions returnscount of delimited fields in the string.  
-  >Example: If the given string is ‘john, ron, harry, rowling’ then this function will give count 3 for delimiter ‘,’ as shown below.  
-  >Dcount(link_name,’,’) =3
+  >This functions returns count of delimited fields in the string.  
+  >Example: If the given string is ‘john,ron,harry,rowling’ then this function will give count 4 for delimiter ‘,’ as shown below.  
+  >Dcount(link_name,’,’) = 4
 
 reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
   
