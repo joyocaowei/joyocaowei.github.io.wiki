@@ -28,4 +28,14 @@ input.col是一个varchar类型的值，如果它不是一个decimal，那么上
 #### CHANGE CAPTURE Stage in Datastage
 
 参考文章：http://www.databaseetl.com/change-capture-stage-datastage/
+
+#### Datastage Transformer
+##### STRING FUNCTIONS in Transformer
+- Dcount
+
+  >This functions returnscount of delimited fields in the string.  
+  >Example: If the given string is ‘john, ron, harry, rowling’ then this function will give count 3 for delimiter ‘,’ as shown below.  
+  >Dcount(link_name,’,’) =3
+
+reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
   
