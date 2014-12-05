@@ -3,34 +3,19 @@
 [IBM官方文档地址](http://www-01.ibm.com/support/knowledgecenter/SSSH27_7.1.2/com.ibm.rational.clearcase.help.ic.doc/helpindex_clearcase.htm), 其中的Reference里面有所有的cleartool子命令
 
 
-打开文件$HOME/.cshrc, 增加一行`alias ct /usr/atria/bin/cleartool`, 之后可以使用ct替代cleartool
+打开文件$HOME/.cshrc(或者.bashrc), 增加一行`alias ct /usr/atria/bin/cleartool`, 之后可以使用ct替代cleartool
 
 #### 创建一个view并与stream关联
 
 `ct mkview -tag viewname -stream streamname@/vobs/xxxx_pvobxx -stgloc -auto`
 
->viewname最好是你的id名加上streamname, 比如**a531742_gmr_etl_fcc_08.00**
-
->下面我大致罗列一下目前我所知道的
-
->gmr_etl_08.00_integration@/vobs/nbos_pvob04  对应目录`/vobs/ssgm03/gmr_etl`
-
->gmr_etl_bsc_08.00_integration@/vobs/nbos_pvob04  对应目录`/vobs/ssgm03/gmr_etl_bsc`
-
->gmr_etl_ord_08.00_integration@/vobs/nbos_pvob04
-
->gmr_db_01.00_integration@/vobs/nbos_pvob04  对应目录`/vobs/ssgm03/gmr_db`
-
->gdm_db_01.00_integration@/vobs/nbos_pvob04  对应目录`/vobs/ssgm/gdm_db`
-
->gmr_etl_fcc_08.00_integration@/vobs/nbst_pvob13  对应目录`/vobs/ssgm05/gmr_etl_fcc`
-
+>viewname最好是你的id名加上streamname, 比如**123456_streamname**
 
 `ct lsview`  List all views
 
 `ct setview viewname`
 >利用上面的命令查找你自己的某个view, 然后此命令用于set这个view  
->it allows you to view the Clearcase archive from /vobs/ssgm03/..
+>it allows you to view the Clearcase archive from /vobs/xxxx/..
 
 
 #### 最基本的操作
@@ -80,7 +65,7 @@
 
 `ct diffbl -versions [baseline1] [baseline2]`
 
-For example, `ct diffbl -versions gmr_etl_bsc_08.00_11_20_2014@/vobs/nbos_pvob04 gmr_etl_bsc_08.00_11_27_2014@/vobs/nbos_pvob04`
+For example, `ct diffbl -versions baseline1@/vobs/nbos_pvobxx baseline2@/vobs/nbos_pvobxx`
 
 
 #### Last but not the least
