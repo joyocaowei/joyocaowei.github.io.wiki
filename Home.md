@@ -13,6 +13,11 @@ Welcome to the joyocaowei.github.io wiki!
 - Python
 - C
 
+### General knowledge
+- 正则表达式
+  - 有穷自动机(Finite Automata)
+  - 正则引擎(Regex Engine)
+
 ### Dev-Tools
 - Vim
 - Sublime Text 3
