@@ -10,3 +10,4 @@
   >You can find the array length using expression `sizeof(arrayName)/sizeof(arrayName[0])`, where **sizeof(arrayName)** returns the total bytes of the array and **sizeof(arrayName[0])** returns the bytes of first element.
 
 [C Programming Language Basics](http://www.ntu.edu.sg/home/ehchua/programming/cpp/c1_Basics.html)
+[C 语言中你想不到的一些问题](http://github.tiankonguse.com/blog/2014/12/05/c-base/)
