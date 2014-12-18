@@ -15,6 +15,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [SICP](http://mitpress.mit.edu/sicp/)
 - Python
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
+  - [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
 - C
 
 ### General knowledge
