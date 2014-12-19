@@ -39,6 +39,10 @@ Welcome to the joyocaowei.github.io wiki!
 - Ubuntu desktop 14.04
 
 
+### Community
+[stackoverflow](http://stackoverflow.com/)
+[programmerinterview](http://www.programmerinterview.com/)
+
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
 [2]: http://deathking.github.io/yast-cn/
 [3]: http://zhengkun.info/2014/10/09/git_usage.html
