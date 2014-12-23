@@ -42,6 +42,7 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Community
 [stackoverflow](http://stackoverflow.com/)
+
 [programmerinterview](http://www.programmerinterview.com/)
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
