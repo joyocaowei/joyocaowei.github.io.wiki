@@ -1,5 +1,17 @@
 #### Summary
 [InfoSphere DataStage V8.5 的新特性](http://www.ibm.com/developerworks/cn/data/library/techarticle/dm-1107lul/)
+[Commands for controlling InfoSphere DataStage jobs](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.cliapi.ref.doc/topics/r_dsvjbref_Commands_for_Controlling_WebSphere_DataStage_Jobs.html)
+
+#### dsjob
+
+- `dsjob -jobinfo [useid] project job|job_id`
+
+- `dsjob -logdetail [useid] project job|job_id entry`
+
+- `dsjob -report [useid] project job|jobid [report_type]`
+
+ >report_type可以是BASIC, DETAIL, XML(一般使用DETAIL)
+
 
 #### Filter stage where clause
 
