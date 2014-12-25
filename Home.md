@@ -14,6 +14,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
   - [SICP](http://mitpress.mit.edu/sicp/)
 - Python
+  - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
   - [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
 - C
