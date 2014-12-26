@@ -17,6 +17,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
   - [A Byte of Python](http://www.swaroopch.com/notes/python/)
   - [The Python Challenge](http://www.pythonchallenge.com/)
+  - [Pygame](http://www.pygame.org/wiki/tutorials)
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
   - [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
 - C
