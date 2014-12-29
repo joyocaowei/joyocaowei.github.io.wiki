@@ -38,6 +38,7 @@ Welcome to the joyocaowei.github.io wiki!
 ### Network
 - HTTP
   - [HTTP下午茶](http://happypeter.github.io/tealeaf-http/)
+  - [HTTP权威指南](http://book.douban.com/subject/10746113/)
 - TCP/IP
 
 ### Operating System
