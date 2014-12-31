@@ -16,6 +16,7 @@ Welcome to the joyocaowei.github.io wiki!
 - Python
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
   - [A Byte of Python](http://www.swaroopch.com/notes/python/)
+  - [Problem Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
   - [The Python Challenge](http://www.pythonchallenge.com/)
   - [Pygame](http://www.pygame.org/wiki/tutorials)
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
