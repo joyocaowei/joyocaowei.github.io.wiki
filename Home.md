@@ -27,7 +27,9 @@ Welcome to the joyocaowei.github.io wiki!
 - 正则表达式
   - 有穷自动机(Finite Automata)
   - 正则引擎(Regex Engine)
-
+- 傅立叶分析
+  - 漫画傅立叶分析
+  - 知乎上的掐死系列
 ### Dev-Tools
 - Vim
 - Sublime Text 3
