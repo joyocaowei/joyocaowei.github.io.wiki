@@ -15,12 +15,12 @@ Welcome to the joyocaowei.github.io wiki!
   - [SICP](http://mitpress.mit.edu/sicp/)
 - Python
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
-  - [A Byte of Python](http://www.swaroopch.com/notes/python/)
   - [Problem Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
   - [The Python Challenge](http://www.pythonchallenge.com/)
   - [Pygame](http://www.pygame.org/wiki/tutorials)
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
   - [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+  - [how to build a search engine - Udacity](https://www.udacity.com/course/cs101)
 - C
 
 ### General knowledge
