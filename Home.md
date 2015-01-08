@@ -30,6 +30,7 @@ Welcome to the joyocaowei.github.io wiki!
 - 傅立叶分析
   - 漫画傅立叶分析
   - 知乎上的掐死系列
+
 ### Dev-Tools
 - Vim
 - Sublime Text 3
