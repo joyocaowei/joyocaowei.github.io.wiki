@@ -21,6 +21,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
   - [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
   - [how to build a search engine - Udacity](https://www.udacity.com/course/cs101)
+  - [6001x_additional_resources](https://courses.edx.org/c4x/MITx/6.00.1x_5/asset/6001x_additional_resources.pdf)
 - C
 
 ### General knowledge
