@@ -37,6 +37,7 @@ Welcome to the joyocaowei.github.io wiki!
 - Sublime Text 3
 - IDEA
 - Git
+  - [GotGitHub](http://www.worldhello.net/gotgithub/index.html)
   - [Git 常用命令用法：程序员的场景][3]
   - [Pro Git 2nd](http://git-scm.com/book/en/v2)
 
