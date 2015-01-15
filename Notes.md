@@ -18,3 +18,25 @@ spaces) in the output.
 [C Programming Language Basics](http://www.ntu.edu.sg/home/ehchua/programming/cpp/c1_Basics.html)
 
 [C 语言中你想不到的一些问题](http://github.tiankonguse.com/blog/2014/12/05/c-base/)
+
+#### Python
+##### 取出从小到的一组数中的连续自然数
+
+``` python
+slist = ['1','3','4','5','6','8','12','13','16','18','20','24','25','26','28']
+
+length=len(slist)
+s=slist[0]
+
+def numbers(strings):
+    if strings.find(',') > 0:
+        print(strings)
+
+for i in range(length):
+    if i>0 and int(slist[i])==int(slist[i-1])+1:
+        s=s+','+slist[i]
+    else:
+        numbers(s)
+        s=slist[i]
+numbers(s)
+```
