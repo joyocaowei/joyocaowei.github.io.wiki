@@ -28,15 +28,15 @@ slist = ['1','3','4','5','6','8','12','13','16','18','20','24','25','26','28']
 length=len(slist)
 s=slist[0]
 
-def numbers(strings):
+def displays(strings):
     if strings.find(',') > 0:
         print(strings)
 
-for i in range(length):
-    if i>0 and int(slist[i])==int(slist[i-1])+1:
-        s=s+','+slist[i]
+for i in range(1, length):
+    if int(slist[i]) == int(slist[i-1]) + 1:
+        s += ',' + slist[i]
     else:
-        numbers(s)
-        s=slist[i]
-numbers(s)
+        displays(s)
+        s = slist[i]
+displays(s)
 ```
