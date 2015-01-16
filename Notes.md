@@ -23,16 +23,20 @@ spaces) in the output.
 ##### 取出从小到的一组数中的连续自然数
 
 ``` python
-slist = ['1','3','4','5','6','8','12','13','16','18','20','24','25','26','28']
+slist = []
+file = open("numbers.txt", "r")
+for line in file:
+    slist.append(line.strip('\n'))
 
-length=len(slist)
-s=slist[0]
+file.close()
+
+s = slist[0]
 
 def displays(strings):
     if strings.find(',') > 0:
         print(strings)
 
-for i in range(1, length):
+for i in range(1, len(slist)):
     if int(slist[i]) == int(slist[i-1]) + 1:
         s += ',' + slist[i]
     else:
