@@ -14,6 +14,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
   - [SICP](http://mitpress.mit.edu/sicp/)
   - [The Little Schemer](http://www.ccs.neu.edu/home/matthias/BTLS/)
+  - [Ditro blog](http://deathking.github.io/)
 - Python
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
   - [Problem Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
