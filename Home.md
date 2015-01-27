@@ -13,6 +13,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [Yet Another Scheme Tutorial][2]
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
   - [SICP](http://mitpress.mit.edu/sicp/)
+  - [The Little Schemer](http://www.ccs.neu.edu/home/matthias/BTLS/)
 - Python
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
   - [Problem Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
@@ -58,5 +59,5 @@ Welcome to the joyocaowei.github.io wiki!
 [programmerinterview](http://www.programmerinterview.com/)
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
-[2]: http://deathking.github.io/yast-cn/
+[2]: http://www.shido.info/lisp/idx_scm_e.html
 [3]: http://zhengkun.info/2014/10/09/git_usage.html
