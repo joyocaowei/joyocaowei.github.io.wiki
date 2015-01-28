@@ -2,6 +2,7 @@
 
 #### 配置文件
 ``` json
+Preferences -> Settings – User
 {
 	"color_scheme": "Packages/Monokai Extended/Monokai Extended Bright.tmTheme",
 	"draw_white_space": "all",
@@ -17,6 +18,12 @@
 	"word_wrap": true,
 	"wrap_width": 100
 }
+
+Preferences -> Key Bindings – User
+
+[
+    {"keys": ["ctrl+shift+f"], "command": "reindent" , "args": {"single_line": false}}
+]
 ```
 #### 快捷键(Keyboard Shortcuts)
 
