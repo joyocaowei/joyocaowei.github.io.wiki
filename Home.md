@@ -7,6 +7,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [Google's Shell Style Guide][1]
   - [TLCL](http://billie66.github.io/TLCL)
   - Advanced Bash-Scripting Guide [HTML](http://tldp.org/LDP/abs/html/index.html) [PDF](http://tldp.org/LDP/abs/abs-guide.pdf)
+  - shell十三问(ChinaUnix 精华帖)
 
 - Java
 - Lisp
