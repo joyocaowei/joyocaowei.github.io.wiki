@@ -63,7 +63,12 @@ reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
 
 #### COLUMN and ROW Generator Stage in Datastage
 
-[COLUMN and ROW Generator Stage in Datastage](http://www.databaseetl.com/column-row-generator-stage-datastage/)
+*[COLUMN and ROW Generator Stage in Datastage](http://www.databaseetl.com/column-row-generator-stage-datastage/)*
+
+- Use column generator if we want to create new column with static value in each row
+- Use modify stage if have to modify structure data or deriving it from old column input
+- Use transformer if the logic is difficult
+- Use native function from db to remove complexities in datastage if possible.
 
 #### [Using a loop in a sequence](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.design.doc/topics/r_ddesref_Examples_of_Using_Loop_Stages.html)
 
