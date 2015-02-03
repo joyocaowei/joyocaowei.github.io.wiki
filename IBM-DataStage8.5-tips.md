@@ -1,4 +1,6 @@
 #### Summary
+**IBM Infosphere Datastage is a data warehousing tool by IBM.**
+
 [InfoSphere DataStage V8.5 的新特性](http://www.ibm.com/developerworks/cn/data/library/techarticle/dm-1107lul/)
 
 [Commands for controlling InfoSphere DataStage jobs](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.cliapi.ref.doc/topics/r_dsvjbref_Commands_for_Controlling_WebSphere_DataStage_Jobs.html)
@@ -58,6 +60,10 @@ Any of these can be combined using AND or OR.
   >然后使用StringToDecimal (input.col), 得到值为1253.1230
 
 reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
+
+#### COLUMN and ROW Generator Stage in Datastage
+
+[COLUMN and ROW Generator Stage in Datastage](http://www.databaseetl.com/column-row-generator-stage-datastage/)
 
 #### [Using a loop in a sequence](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.design.doc/topics/r_ddesref_Examples_of_Using_Loop_Stages.html)
 
