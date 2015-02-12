@@ -46,6 +46,10 @@ Any of these can be combined using AND or OR.
   >Transformer Iteration is only included in Datastage 8.5 and higher versions.  
   >一个关于@ITERATION的例子: [Unleashing the Power in DataStage 8.5 - #1: Looping Transformer](https://www-304.ibm.com/connections/blogs/infosphere/entry/unlocking_the_power_in_datastage_8_5_1_looping_transformer65?lang=en_us)
 
+- @INROWNUM
+  >Right('00000' : @INROWNUM, 5)  
+  >Output is like: 00001,00002,00003, ... , 00015, ...
+
 - Dcount
 
   >This functions returns count of delimited fields in the string.  
