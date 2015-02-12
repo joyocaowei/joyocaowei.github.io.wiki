@@ -54,6 +54,8 @@ Welcome to the joyocaowei.github.io wiki!
 - CSAPP(深入理解计算机系统)
 - Ubuntu desktop 14.04
 
+### English
+- [The Elements of Style](http://www.crockford.com/wrrrld/style.html)
 
 ### Community
 [stackoverflow](http://stackoverflow.com/)
