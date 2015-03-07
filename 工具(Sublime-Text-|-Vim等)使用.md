@@ -37,28 +37,16 @@ Preferences -> Key Bindings – User
 
 ``` vim
 syntax on "打开语法亮度
-
 set number "显示行号
-
 set nocompatible
-
 set hlsearch "高量搜索
-
 colorscheme desert
-
 set autoindent "把当前行的对起格式应用到下一行
-
-set smartindent "智能的选择对起方式
-
+set smartindent "智能的选择对齐方式
 set tabstop=4 "设置制表符为四个空格 
-
 set shiftwidth=4 "将换行自动缩进设置成4个空格
-
 set expandtab "空格代替制表符
-
 filetype plugin indent on 
-
 set pastetoggle=<F4> "这样复制的时候格式不会变乱
-
 set noai
 ```
