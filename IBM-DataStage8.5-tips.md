@@ -77,3 +77,10 @@ reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
 #### [Using a loop in a sequence](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.design.doc/topics/r_ddesref_Examples_of_Using_Loop_Stages.html)
 
 #### [XSLT in datastage8.5](http://www-01.ibm.com/support/knowledgecenter/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.pack.xml.doc/topics/r_pack_xmldesigner_Sample_XSLT_Stylesheet.html)
+
+#### Write Routines In Datastage
+There are 3 kind of routines is there in Datastage.
+
+- server routines will write in **BASIC Language**
+- parlell routines will write in **C/C++ Language**
+- mainframe routines which will used in mainframe jobs
