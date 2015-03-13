@@ -37,7 +37,7 @@
 `ct ci -nc .`  **check in 当前的目录**
 
 `ct mkdir new_dir`  **新增一个目录**
-
+`cleartool protect -chmod 755 file/folder` 更改文件或者目录的权限
 
 #### 放弃co某个文件
 
