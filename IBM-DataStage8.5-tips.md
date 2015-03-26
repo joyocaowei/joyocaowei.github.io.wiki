@@ -97,3 +97,16 @@ Step3: Double click on the place where we define the value for a variable. On do
 a) using Job Sequence(overriding) : In the job sequence,we use "Job activity" to call a job.When you select a job in the job activity, the list of parameters that are defined in the parallel job appears in the properties of job activity. There, you can change the path to your desired path. In this case, when the parallel job runs from the master sequence,$PROJDEF value will be overridden by the value being passed from the Job sequece.
 
 b)Using Datastage Administrator(change) : In the datastage administrator,you can change the value of Env variable to your desired path.When the job runs,it will run for the changed value.
+
+#### [Orchadmin Command in DataStage](https://www.ibm.com/developerworks/community/blogs/nix/entry/orchadmin_command_datastage?lang=en)
+For example, DESCRIBE: $orchadmin describe [options] descriptorfile.ds
+
+This is the single most important command.
+Without any option lists the no.of.partitions, no.of.segments, valid segments, and preserve partitioning flag details of the persistent dataset.
+>-c: Print the configuration file that is written in the dataset if any  
+-p: Lists down the partition level information  
+-f: Lists down the file level information in each partition  
+-e: List down the segment level information  
+-s: List down the meta-data schema of the information  
+-v: Lists all segments, valid or otherwise  
+-l: Long listing. Equivalent to -f -p -s -v -e
