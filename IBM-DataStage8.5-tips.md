@@ -15,6 +15,20 @@
 
  >report_type可以是BASIC, DETAIL, XML(一般使用DETAIL)
 
+##### job status
+-   0) echo "Running" ;;
+-   1) echo "Finished" ;;
+-   2) echo "Finished (see log)" ;;
+-   3) echo "Failed" ;;
+-  11) echo "Validated" ;;
+-  12) echo "Validated (see log)" ;;
+-  13) echo "Validation failed" ;;
+-  21) echo "Has been reset" ;;
+-  96) echo "Crashed" ;;
+-  97) echo "Stopped" ;;
+-  98) echo "Not Compiled" ;;
+-  99) echo "Not Running" ;;
+-   *) echo "Unknown status" ;;
 
 #### Filter stage where clause
 
@@ -99,14 +113,6 @@ a) using Job Sequence(overriding) : In the job sequence,we use "Job activity" to
 b)Using Datastage Administrator(change) : In the datastage administrator,you can change the value of Env variable to your desired path.When the job runs,it will run for the changed value.
 
 #### [Orchadmin Command in DataStage](https://www.ibm.com/developerworks/community/blogs/nix/entry/orchadmin_command_datastage?lang=en)
-For example, DESCRIBE: $orchadmin describe [options] descriptorfile.ds
+For example, DESCRIBE: $orchadmin describe [options] descriptorfile.ds  
+DUMP: $orchadmin dump [options] descriptorfile.ds
 
-This is the single most important command.
-Without any option lists the no.of.partitions, no.of.segments, valid segments, and preserve partitioning flag details of the persistent dataset.
->-c: Print the configuration file that is written in the dataset if any  
--p: Lists down the partition level information  
--f: Lists down the file level information in each partition  
--e: List down the segment level information  
--s: List down the meta-data schema of the information  
--v: Lists all segments, valid or otherwise  
--l: Long listing. Equivalent to -f -p -s -v -e
