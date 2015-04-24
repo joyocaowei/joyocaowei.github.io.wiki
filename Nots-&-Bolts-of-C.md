@@ -13,3 +13,14 @@
 
 `char *(* c[10])(int **p)`
 >c is array of 10 pointer to function returning pointer to char.
+
+#### **sizeof**
+  >C provides an unary sizeof operator to get the size of the operand (in bytes). The following program uses sizeof operator to print the size of the fundamental types.
+
+  >The sizeof is a keyword, but it is a compile-time operator that determines the size, in bytes, of a variable or data type.
+
+  >You can find the array length using expression `sizeof(arrayName)/sizeof(arrayName[0])`, where **sizeof(arrayName)** returns the total bytes of the array and **sizeof(arrayName[0])** returns the bytes of first element.
+
+[C Programming Language Basics](http://www.ntu.edu.sg/home/ehchua/programming/cpp/c1_Basics.html)
+
+[C 语言中你想不到的一些问题](http://github.tiankonguse.com/blog/2014/12/05/c-base/)
