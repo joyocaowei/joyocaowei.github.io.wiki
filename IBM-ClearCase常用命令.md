@@ -68,8 +68,10 @@
 For example, `ct diffbl -versions baseline1@/vobs/nbos_pvobxx baseline2@/vobs/nbos_pvobxx`
 
 #### 一些查询命令
-`cleartool lsbl -s` 查询baseline
-`cleartool lsstream -cview` 
+`cleartool lsbl -s` 查询baseline  
+`cleartool lsstream -cview`  
+`cleartool lsbl -long -component <component-selector@UCM Project Vob> –cview`  
+`cleartool lsvob`  
 
 #### Last but not the least
 
