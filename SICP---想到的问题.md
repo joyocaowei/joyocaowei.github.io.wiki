@@ -16,3 +16,14 @@
 1 ]=> (cons 1 2)
 ;Value: (1 . 2)
 ```
+
+##### accumulate
+``` lisp
+;累加器实现  
+
+(define (foo n)
+        (lambda (i) (set! n (+ n i)) n))
+(define accu (foo 3)) ;这时accu的值为3
+(accu 4)              ;value为7
+(accu 5)              ;value为12
+```
