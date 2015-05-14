@@ -14,10 +14,11 @@ Welcome to the joyocaowei.github.io wiki!
 - Java
 - Lisp
   - [Yet Another Scheme Tutorial][2]
-  - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
   - [SICP](http://mitpress.mit.edu/sicp/)
   - [The Little Schemer](http://www.ccs.neu.edu/home/matthias/BTLS/)
   - [Ditro blog](http://deathking.github.io/)
+  - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
+
 - Python
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
   - [Problem Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
@@ -25,7 +26,6 @@ Welcome to the joyocaowei.github.io wiki!
   - [Pygame](http://www.pygame.org/wiki/tutorials)
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
   - [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
-  - [how to build a search engine - Udacity](https://www.udacity.com/course/cs101)
   - [6001x_additional_resources](https://courses.edx.org/c4x/MITx/6.00.1x_5/asset/6001x_additional_resources.pdf)
 - C
 
@@ -54,6 +54,7 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Operating System
 - CSAPP(深入理解计算机系统)
+- APUE
 - Ubuntu desktop 14.04
 
 ### English
