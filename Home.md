@@ -11,7 +11,6 @@ Welcome to the joyocaowei.github.io wiki!
   - [Greg's Wiki](http://mywiki.wooledge.org/)
   - shell十三问(ChinaUnix 精华帖)
 
-- Java
 - Lisp
   - [Yet Another Scheme Tutorial][2]
   - [SICP](http://mitpress.mit.edu/sicp/)
@@ -27,12 +26,16 @@ Welcome to the joyocaowei.github.io wiki!
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
   - [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
   - [6001x_additional_resources](https://courses.edx.org/c4x/MITx/6.00.1x_5/asset/6001x_additional_resources.pdf)
+
 - C
+  - K&R C
+  - Pointer on C
 
 ### General knowledge
 - 正则表达式
   - 有穷自动机(Finite Automata)
   - 正则引擎(Regex Engine)
+  - 正则指引
 - 傅立叶分析
   - 漫画傅立叶分析
   - 知乎上的掐死系列
@@ -40,7 +43,6 @@ Welcome to the joyocaowei.github.io wiki!
 ### Dev-Tools
 - Vim
 - Sublime Text 3
-- IDEA
 - Git
   - [GotGitHub](http://www.worldhello.net/gotgithub/index.html)
   - [Git 常用命令用法：程序员的场景][3]
@@ -54,8 +56,11 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Operating System
 - CSAPP(深入理解计算机系统)
-- APUE
+- APUE 3E
 - Ubuntu desktop 14.04
+
+### DataBase
+- DataBase Concepts 6th
 
 ### English
 - [The Elements of Style](http://www.crockford.com/wrrrld/style.html)
