@@ -1,3 +1,5 @@
+**Autosys, The complete name now should be CA Workload Automation AE, where AE refers to Autosys Edition. It is a similar to the CRON automation control system, the distributed architecture.**
+
 #### Meaning of AutoSys status
 
 |STATUS|AUTOSTATUS|Meaning     |
@@ -21,3 +23,5 @@ In autosys job, command attribute just one line command. If you want to execute 
 
 #### Reference
 [AutoSys Cheatsheet](http://supportconnectw.ca.com/public/autosys/infodocs/autosys_cheatsheet.asp)
+
+[Autosys (CA Workload Automation AE) learning summary](http://www.programering.com/a/MDMzQDNwATk.html)
