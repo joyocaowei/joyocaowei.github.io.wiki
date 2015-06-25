@@ -24,7 +24,7 @@
 `ct co -nc xxx`  **检出文件xxx**  
 `ct ci -nc xxx`  **检入文件xxx**  
 `ct lsco -r`
->List all checked out files recusivly looks in cueernt directory and sub directories.
+>List all checked out files recursively looks in current directory and sub directories.
 
 
 #### 新增目录和文件
