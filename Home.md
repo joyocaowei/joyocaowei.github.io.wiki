@@ -31,6 +31,7 @@ Welcome to the joyocaowei.github.io wiki!
 - C
   - K&R C
   - Pointer on C
+  - [Computer Science from the Bottom Up](http://www.bottomupcs.com/)
 
 ### General knowledge
 - 正则表达式
