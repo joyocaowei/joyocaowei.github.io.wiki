@@ -12,6 +12,9 @@ Welcome to the joyocaowei.github.io wiki!
   - [Greg's Wiki](http://mywiki.wooledge.org/)
   - shell十三问(ChinaUnix 精华帖)
 
+- Perl
+  - [Learn Perl in about 2 hours 30 minutes](http://qntm.org/files/perl/perl.html)
+
 - Lisp
   - [Yet Another Scheme Tutorial][2]
   - [SICP](http://mitpress.mit.edu/sicp/)
