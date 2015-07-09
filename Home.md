@@ -10,6 +10,7 @@ Welcome to the joyocaowei.github.io wiki!
   - Advanced Bash-Scripting Guide [HTML](http://tldp.org/LDP/abs/html/index.html) [PDF](http://tldp.org/LDP/abs/abs-guide.pdf)
   - [Bash Reference Manual](http://www.gnu.org/software/bash/manual/html_node/index.html)
   - [Greg's Wiki](http://mywiki.wooledge.org/)
+  - [The AWK Manual](http://www.staff.science.uu.nl/~oostr102/docs/nawk/nawk_toc.html)
   - shell十三问(ChinaUnix 精华帖)
 
 - Perl
@@ -34,6 +35,7 @@ Welcome to the joyocaowei.github.io wiki!
 - C
   - K&R C
   - Pointer on C
+  - Expert C Programming
   - [Computer Science from the Bottom Up](http://www.bottomupcs.com/)
 
 ### General knowledge
@@ -61,11 +63,11 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Operating System
 - CSAPP(深入理解计算机系统)
-- APUE 3E
+- APUE 3E(unix环境高级编程)
 - Ubuntu desktop 14.04
 
 ### DataBase
-- DataBase Concepts 6th
+- DataBase System Concepts 6th
 
 ### English
 - [The Elements of Style](http://www.crockford.com/wrrrld/style.html)
