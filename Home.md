@@ -17,8 +17,8 @@ Welcome to the joyocaowei.github.io wiki!
   - [Learn Perl in about 2 hours 30 minutes](http://qntm.org/files/perl/perl.html)
 
 - Lisp
-  - [Yet Another Scheme Tutorial][2]
   - [SICP](http://mitpress.mit.edu/sicp/)
+  - The Implementation of Functional Programming Languages
   - [The Little Schemer](http://www.ccs.neu.edu/home/matthias/BTLS/)
   - [Ditro blog](http://deathking.github.io/)
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
@@ -78,5 +78,4 @@ Welcome to the joyocaowei.github.io wiki!
 [programmerinterview](http://www.programmerinterview.com/)
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
-[2]: http://www.shido.info/lisp/idx_scm_e.html
 [3]: http://zhengkun.info/2014/10/09/git_usage.html
