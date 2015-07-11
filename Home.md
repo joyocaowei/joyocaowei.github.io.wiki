@@ -64,6 +64,7 @@ Welcome to the joyocaowei.github.io wiki!
 ### Operating System
 - CSAPP(深入理解计算机系统)
 - APUE 3E(unix环境高级编程)
+- Understanding the Linux Kernel
 - Ubuntu desktop 14.04
 
 ### DataBase
