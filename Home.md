@@ -72,6 +72,8 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### English
 - [The Elements of Style](http://www.crockford.com/wrrrld/style.html)
+- [American English Pronunciation Workshop](http://www.youku.com/playlist_show/id_18365468.html)
+- [American Accent Training](http://book.douban.com/subject/21354939/)
 
 ### Community
 [stackoverflow](http://stackoverflow.com/)
