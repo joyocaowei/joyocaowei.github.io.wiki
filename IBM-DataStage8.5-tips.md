@@ -77,6 +77,8 @@ Any of these can be combined using AND or OR.
   >若input.col为"1253.123", 那么IsValid("decimal[10,4]",input.col)为1  
   >然后使用StringToDecimal (input.col), 得到值为1253.1230
 
+- [Legacy null processing](http://dwz.cn/1cOKww)
+
 reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
 
 #### COLUMN and ROW Generator Stage in Datastage
@@ -115,4 +117,3 @@ b)Using Datastage Administrator(change) : In the datastage administrator,you can
 #### [Orchadmin Command in DataStage](https://www.ibm.com/developerworks/community/blogs/nix/entry/orchadmin_command_datastage?lang=en)
 For example, DESCRIBE: $orchadmin describe [options] descriptorfile.ds  
 DUMP: $orchadmin dump [options] descriptorfile.ds
-
