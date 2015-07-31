@@ -30,6 +30,10 @@ timezone: PRC
 ```
 > Start job based on timezone
 
+#### Job Attributes
+
+`term_run_time` **Terminate this job Mins after starting**
+
 #### Reference
 [AutoSys Cheatsheet](http://supportconnectw.ca.com/public/autosys/infodocs/autosys_cheatsheet.asp)
 
