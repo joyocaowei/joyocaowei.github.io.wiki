@@ -3,11 +3,12 @@ Welcome to the joyocaowei.github.io wiki!
 **感觉需要梳理一下自己的知识系统，包括学习计划，这样学习的目的性会强一点。**
 
 ### Programming-Languge
-- Linux shell
+- Linux/shell
   - [Google's Shell Style Guide][1]
   - [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line)
   - [TLCL](http://billie66.github.io/TLCL)
   - Advanced Bash-Scripting Guide [HTML](http://tldp.org/LDP/abs/html/index.html) [PDF](http://tldp.org/LDP/abs/abs-guide.pdf)
+  - [Advanced Linux Programming](http://www.advancedlinuxprogramming.com/)
   - [Bash Reference Manual](http://www.gnu.org/software/bash/manual/html_node/index.html)
   - [Greg's Wiki](http://mywiki.wooledge.org/)
   - [The AWK Manual](http://www.staff.science.uu.nl/~oostr102/docs/nawk/nawk_toc.html)
@@ -64,6 +65,7 @@ Welcome to the joyocaowei.github.io wiki!
 ### Operating System
 - CSAPP(深入理解计算机系统)
 - APUE 3E(unix环境高级编程)
+- How Linux Works, 2nd edition
 - Understanding the Linux Kernel
 - Ubuntu desktop 14.04
 
