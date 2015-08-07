@@ -114,6 +114,11 @@ a) using Job Sequence(overriding) : In the job sequence,we use "Job activity" to
 
 b)Using Datastage Administrator(change) : In the datastage administrator,you can change the value of Env variable to your desired path.When the job runs,it will run for the changed value.
 
+#### Lookup Stage
+
+A lookup stage will get the reference data set to memory before it stats matching the data. But while considering the data for lookup it will only select the first matching record from the reference dataset and drops all the other based on the Keys. Hence is the warning message `"Ignoring duplicate entry at table record "XXXX"; no further warnings will be issued for this table`.
+ 
+
 #### [Orchadmin Command in DataStage](https://www.ibm.com/developerworks/community/blogs/nix/entry/orchadmin_command_datastage?lang=en)
 For example, DESCRIBE: $orchadmin describe [options] descriptorfile.ds  
 DUMP: $orchadmin dump [options] descriptorfile.ds
