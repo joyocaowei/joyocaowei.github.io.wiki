@@ -122,3 +122,7 @@ A lookup stage will get the reference data set to memory before it stats matchin
 #### [Orchadmin Command in DataStage](https://www.ibm.com/developerworks/community/blogs/nix/entry/orchadmin_command_datastage?lang=en)
 For example, DESCRIBE: $orchadmin describe [options] descriptorfile.ds  
 DUMP: $orchadmin dump [options] descriptorfile.ds
+
+### Fix Warnings
+
+1. In DB stage: `CAST(FieldA AS VARCHAR2(3))`
