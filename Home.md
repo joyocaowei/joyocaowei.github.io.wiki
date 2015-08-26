@@ -26,6 +26,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
 
 - Python
+  - [Full Stack Python](https://www.fullstackpython.com/)
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
   - [Problem Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
   - [The Python Challenge](http://www.pythonchallenge.com/)
@@ -77,6 +78,7 @@ Welcome to the joyocaowei.github.io wiki!
 - [The Elements of Style](http://www.crockford.com/wrrrld/style.html)
 - [American English Pronunciation Workshop](http://www.youku.com/playlist_show/id_18365468.html)
 - [American Accent Training](http://book.douban.com/subject/21354939/)
+- [The Writing of English]
 
 ### Community
 [stackoverflow](http://stackoverflow.com/)
