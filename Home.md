@@ -59,7 +59,7 @@ Welcome to the joyocaowei.github.io wiki!
   - [Pro Git 2nd](http://git-scm.com/book/en/v2)
 
 ### Network
-- HTTP
+- [HTTP - Hypertext Transfer Protocol](http://www.w3.org/Protocols/)
   - [HTTP下午茶](http://happypeter.github.io/tealeaf-http/)
   - [HTTP权威指南](http://book.douban.com/subject/10746113/)
 - TCP/IP
