@@ -1,27 +1,32 @@
 ### 网络工具
 
 1. http://asciiflow.com/
+2. http://devdocs.io/
+3. http://www.tutorialspoint.com/
+4. http://hackr.io/
 
 
 ### Sublime Text
 
 #### 配置文件
-``` json
+```
 Preferences -> Settings – User
 {
-	"color_scheme": "Packages/Monokai Extended/Monokai Extended Bright.tmTheme",
-	"draw_white_space": "all",
-	"font_size": 13,
-	"highlight_line": true,
-	"ignored_packages":
-	[
-		"Vintage"
-	],
-	"tab_size": 4,
-	"translate_tabs_to_spaces": true,
-	"trim_trailing_white_space_on_save": true,
-	"word_wrap": true,
-	"wrap_width": 100
+    "color_scheme": "Packages/Monokai Extended/Monokai Extended Bright.tmTheme",
+    "draw_white_space": "all",
+    //[A typeface designed for source code](https://github.com/chrissimpkins/Hack)
+    "font_face": "Hack",
+    "font_size": 13,
+    "highlight_line": true,
+    "ignored_packages":
+    [
+        "Vintage"
+    ],
+    "tab_size": 4,
+    "translate_tabs_to_spaces": true,
+    "trim_trailing_white_space_on_save": true,
+    "word_wrap": true,
+    "wrap_width": 100
 }
 
 Preferences -> Key Bindings – User
