@@ -42,6 +42,8 @@ Welcome to the joyocaowei.github.io wiki!
   - [Computer Science from the Bottom Up](http://www.bottomupcs.com/)
 
 ### General knowledge
+
+- [Dev Documents - hackr.io](http://hackr.io/)
 - 正则表达式
   - 有穷自动机(Finite Automata)
   - 正则引擎(Regex Engine)
