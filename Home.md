@@ -18,12 +18,13 @@ Welcome to the joyocaowei.github.io wiki!
 - Perl
   - [Learn Perl in about 2 hours 30 minutes](http://qntm.org/files/perl/perl.html)
 
-- Lisp
+- Lisp/Haskell
   - [SICP](http://mitpress.mit.edu/sicp/)
   - The Implementation of Functional Programming Languages
   - [The Little Schemer](http://www.ccs.neu.edu/home/matthias/BTLS/)
   - [Ditro blog](http://deathking.github.io/)
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
+  - [Real World Haskell 中文版](http://cnhaskell.com/)
 
 - Python
   - [Full Stack Python](https://www.fullstackpython.com/)
