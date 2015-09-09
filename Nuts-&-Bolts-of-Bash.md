@@ -1,6 +1,12 @@
 #### source
+
 Execute Shell Script Using `. ./` (dot space dot slash)  
-While executing the shell script using “dot space dot slash”, as shown below, **it will execute the script in the current shell without forking a sub shell**. For example, `. ./setup.sh` or `. $HOME/setup.sh`
+While executing the shell script using "dot space dot slash", as shown below, **it will execute the script in the current shell without forking a sub shell**. For example, `. ./setup.sh` or `. $HOME/setup.sh`
+
+#### [Subshell](http://www.tldp.org/LDP/abs/html/subshells.html)
+
+`(cd ~ && other commands)`
+> A subshell is a child process launched by a shell (or shell script).
 
 #### [Arrays](http://www.tldp.org/LDP/abs/html/arrays.html)
 
