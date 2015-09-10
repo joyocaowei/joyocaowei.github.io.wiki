@@ -1,4 +1,16 @@
-#### source
+### [Use the Unofficial Bash Strict Mode](http://redsymbol.net/articles/unofficial-bash-strict-mode/)
+
+``` bash
+#!/bin/bash
+set -euo pipefail
+IFS=$'\n\t'
+```
+
+>The `set -e` option instructs bash to immediately exit if any command has a non-zero exit status.  
+>The `set -u` affects variables.  
+>The `set -o pipefail` setting prevents errors in a pipeline from being masked.
+
+#### Source
 
 Execute Shell Script Using `. ./` (dot space dot slash)  
 While executing the shell script using "dot space dot slash", as shown below, **it will execute the script in the current shell without forking a sub shell**. For example, `. ./setup.sh` or `. $HOME/setup.sh`
