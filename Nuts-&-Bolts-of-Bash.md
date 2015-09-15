@@ -37,4 +37,5 @@ one two three four
 
 #### others
 
-`cat /etc/release` 查看系统
+`cat /etc/release` 查看系统  
+`getent` get entries from administrative database, for example `getent password`
