@@ -71,3 +71,5 @@ to_date的使用: `select to_date(to_char(sysdate,'yyyy-mm-dd'),'yyyy-mm-dd') fr
 3c. Resize Datafile
 
     `ALTER DATABASE DATAFILE '/somewhere/somefile' RESIZE 200M;`
+
+[Managing Data Files and Temp Files](http://docs.oracle.com/cd/E11882_01/server.112/e25494/dfiles.htm#ADMIN012)
