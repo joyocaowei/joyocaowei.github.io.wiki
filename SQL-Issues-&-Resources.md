@@ -69,4 +69,5 @@ to_date的使用: `select to_date(to_char(sysdate,'yyyy-mm-dd'),'yyyy-mm-dd') fr
     commit;
     ```
 3c. Resize Datafile
+
     `ALTER DATABASE DATAFILE '/somewhere/somefile' RESIZE 200M;`
