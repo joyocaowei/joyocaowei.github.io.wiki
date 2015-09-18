@@ -28,7 +28,7 @@ days_of_week: mo, we, fr
 start_times: "10:00, 14:00"
 timezone: PRC
 ```
-> Start job based on timezone
+> Start job based on timezone, in Solaris, you can refer to directory - `/usr/share/lib/zoneinfo`
 
 #### Job Attributes
 
