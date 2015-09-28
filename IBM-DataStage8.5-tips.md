@@ -79,6 +79,8 @@ Any of these can be combined using AND or OR.
 
 - [Legacy null processing](http://dwz.cn/1cOKww)
 
+- [Datastage Substring Operator](http://www-01.ibm.com/support/knowledgecenter/#!/SSZJPZ_8.5.0/com.ibm.swg.im.iis.ds.basic.doc/topics/r_dsbasic_Substring_Operator.html)
+
 reference: http://www.databaseetl.com/datastage-string-functions-in-transformer/
 
 #### COLUMN and ROW Generator Stage in Datastage
