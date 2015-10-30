@@ -18,6 +18,9 @@ Table - **The services that the CamelContext provides**
 
 **DSL**, In Camel, DSL means a fluent Java API that contains methods named for EIP terms.
 
+### Integration with camel
+#### [Quartz Scheduler](https://quartz-scheduler.org/)
+
 ### Reference
 
 Book: Camle In Action
