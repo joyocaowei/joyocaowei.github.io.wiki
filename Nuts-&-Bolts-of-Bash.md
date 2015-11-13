@@ -40,3 +40,4 @@ one two three four
 `cat /etc/release` 查看系统  
 `getent` get entries from administrative database, for example `getent password`  
 `ps -e -o pid,ppid,comm` more infomation use `man ps`
+`ps | grep $$ | awk '{print $4}'` 查看当前使用的shell
