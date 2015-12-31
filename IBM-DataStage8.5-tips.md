@@ -56,6 +56,7 @@ Any of these can be combined using AND or OR.
 参考文章：http://www.databaseetl.com/change-capture-stage-datastage/
 
 #### Datastage Transformer
+- [控件transformer](http://blog.csdn.net/fuwencaho/article/details/24287011)
 - @ITERATION
   >Transformer Iteration is only included in Datastage 8.5 and higher versions.  
   >一个关于@ITERATION的例子: [Unleashing the Power in DataStage 8.5 - #1: Looping Transformer](https://www-304.ibm.com/connections/blogs/infosphere/entry/unlocking_the_power_in_datastage_8_5_1_looping_transformer65?lang=en_us)
