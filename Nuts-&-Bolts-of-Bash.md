@@ -40,4 +40,5 @@ one two three four
 `cat /etc/release | cat /etc/redhat-release | uname -a` **查看系统**  
 `getent` get entries from administrative database, for example `getent password`  
 `ps -e -o pid,ppid,comm` more infomation use `man ps`  
-`ps | grep $$ | awk '{print $4}'` **查看当前使用的shell**
+`ps | grep $$ | awk '{print $4}'` **查看当前使用的shell**  
+`netstat -anp` **查看被打开的端口**
