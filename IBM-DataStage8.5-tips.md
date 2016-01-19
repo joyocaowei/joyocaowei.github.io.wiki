@@ -71,7 +71,7 @@ Any of these can be combined using AND or OR.
   >Example: If the given string is ‘john,ron,harry,rowling’ then this function will give count 4 for delimiter ‘,’ as shown below.  
   >Dcount(link_name,’,’) = 4
 
-- Isvalid function   
+- Isvalid function
   >IsValid("decimal[10,4]",input.col)  
   >input.col是一个varchar类型的值，如果它不是一个decimal，那么上面的函数返回0，否则函数返回1.  
   >若input.col为"ad c", 那么IsValid("decimal[10,4]","ad c")为0;  
@@ -129,3 +129,11 @@ DUMP: $orchadmin dump [options] descriptorfile.ds
 ### Fix Warnings
 
 1. In DB stage: `CAST(FieldA AS VARCHAR2(3))`
+
+### Fix errors
+
+1. Incorrect dboption list; it failed on expected "," or "}", got: "#" line 1
+   > http://www-01.ibm.com/support/docview.wss?uid=swg21386075  
+   > http://www-01.ibm.com/support/docview.wss?uid=swg1JR35048
+
+2. other
