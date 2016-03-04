@@ -42,3 +42,4 @@ one two three four
 `ps -e -o pid,ppid,comm` more infomation use `man ps`  
 `ps | grep $$ | awk '{print $4}'` **查看当前使用的shell**  
 `netstat -anp` **查看被打开的端口**
+`curl -s --head ${url}` **查看网页的header**
