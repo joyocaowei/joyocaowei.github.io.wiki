@@ -42,4 +42,8 @@ one two three four
 `ps -e -o pid,ppid,comm` more infomation use `man ps`  
 `ps | grep $$ | awk '{print $4}'` **查看当前使用的shell**  
 `netstat -anp` **查看被打开的端口**  
-`curl -s --head ${url}` **查看网页的header**
+`curl -s --head ${url}` **查看网页的header**  
+`${JAVA_HOME}/bin/jar vtf name.jar` 查看jar包的详细内容
+> -v 在标准输出中生成详细输出  
+> -t 列出归档目录  
+> -f 制定归档文件名  
