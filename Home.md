@@ -6,7 +6,7 @@ Welcome to the joyocaowei.github.io wiki!
 - Linux/shell
   - [Google's Shell Style Guide][1]
   - [LinuxCommand.org](http://linuxcommand.org/index.php)
-  - [TLCL](http://billie66.github.io/TLCL)
+  - [TLCL](http://book.haoduoshipin.com/tlcl/)
   - [Classic Shell Scripting](http://proyuacouart.wikispaces.com/file/view/Classic_Shell_Scripting.pdf)
   - [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line)
   - Advanced Bash-Scripting Guide [HTML](http://tldp.org/LDP/abs/html/index.html) [PDF](http://tldp.org/LDP/abs/abs-guide.pdf)
@@ -64,12 +64,13 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Network
 - [HTTP - Hypertext Transfer Protocol](http://www.w3.org/Protocols/)
-  - [HTTP下午茶](http://happypeter.github.io/tealeaf-http/)
+  - [HTTP下午茶](http://book.haoduoshipin.com/tealeaf-http/)
   - [HTTP权威指南](http://book.douban.com/subject/10746113/)
 - TCP/IP
+  - [TCP/IP详解 卷Ⅰ]
 
 ### Operating System
-- CSAPP(深入理解计算机系统)
+- CSAPP(深入理解计算机系统 第三版)
 - APUE 3E(unix环境高级编程)
 - How Linux Works, 2nd edition
 - Understanding the Linux Kernel
