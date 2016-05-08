@@ -5,6 +5,7 @@ Welcome to the joyocaowei.github.io wiki!
 ### Programming-Languge
 - Linux/shell
   - [Google's Shell Style Guide][1]
+  - [Java 程序员眼中的 Linux](https://github.com/judasn/Linux-Tutorial)
   - [LinuxCommand.org](http://linuxcommand.org/index.php)
   - [TLCL](http://book.haoduoshipin.com/tlcl/)
   - [Classic Shell Scripting](http://proyuacouart.wikispaces.com/file/view/Classic_Shell_Scripting.pdf)
