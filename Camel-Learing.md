@@ -21,6 +21,18 @@ Table - **The services that the CamelContext provides**
 ### Integration with camel
 #### [Quartz Scheduler](https://quartz-scheduler.org/)
 
+### The most commonly used components
+
+| Component function | Component     | Camel documentation reference |
+| :----------------- | :-----------: | :---------------------------- |
+|File I/O| File/FTP  | http://camel.apache.org/file2.html & http://camel.apache.org/ftp2.html |
+|Asynchronous messaging| JMS | http://camel.apache.org/jms.html |
+|Using web services | CXF | http://camel.apache.org/cxf.html |
+|Networking | MINA | http://camel.apache.org/mina.html |
+|Working with databases | JDBC/JPA | http://camel.apache.org/jdbc.html & http://camel.apache.org/jpa.html |
+|In-memory messaging | Direct/SEDA/VM | http://camel.apache.org/direct.html & http://camel.apache.org/seda.html & http://camel.apache.org/vm.html |
+|Automating tasks | Timer/Quartz | http://camel.apache.org/timer.html & http://camel.apache.org/quartz.html |
+
 ### Reference
 
 Book: Camle In Action
