@@ -4,3 +4,6 @@
 2. this关键字
 
    >`this`关键字只能在方法内部使用, 表示对"调用方法的那个对象"的引用.
+3. [transient](http://stackoverflow.com/questions/910374/why-does-java-have-transient-fields)关键字
+
+   > The `transient` keyword in Java is used to indicate that a field should not be serialized.
