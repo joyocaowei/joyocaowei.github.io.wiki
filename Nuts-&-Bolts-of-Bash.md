@@ -46,4 +46,8 @@ one two three four
 `${JAVA_HOME}/bin/jar vtf name.jar` 查看jar包的详细内容
 > -v 在标准输出中生成详细输出  
 > -t 列出归档目录  
-> -f 制定归档文件名  
+> -f 制定归档文件名 
+ 
+Linux下查看本机IP地址  
+> `/sbin/ifconfig` (under solaris you may need to type `ifconfig -a`)  
+> `ip addr show` (主要看eth0)
