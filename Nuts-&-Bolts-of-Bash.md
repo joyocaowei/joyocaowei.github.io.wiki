@@ -37,13 +37,18 @@ one two three four
 
 #### others
 
-`cat /etc/release | cat /etc/redhat-release | uname -a` **查看系统**  
+查看系统版本
+>**Unix**: `cat /etc/release | cat /etc/redhat-release | uname -a`  
+>**Linux**: `lsb_release -a | cat /etc/issue`
+
 `getent` get entries from administrative database, for example `getent password`  
 `ps -e -o pid,ppid,comm` more infomation use `man ps`  
 `ps | grep $$ | awk '{print $4}'` **查看当前使用的shell**  
 `netstat -anp` **查看被打开的端口**  
-`curl -s --head ${url}` **查看网页的header**  
-`${JAVA_HOME}/bin/jar vtf name.jar` 查看jar包的详细内容
+`curl -s --head ${url}` **查看网页的header** 
+ 
+查看jar包的详细内容
+>`${JAVA_HOME}/bin/jar vtf name.jar`
 > -v 在标准输出中生成详细输出  
 > -t 列出归档目录  
 > -f 制定归档文件名 
