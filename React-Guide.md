@@ -1,3 +1,3 @@
 [React 官网](https://facebook.github.io/react/)
 
-[React 学习指南](http://zhuowenli.github.io/frontend/react-guide.html)
+[精益 React 学习指南](https://zhuanlan.zhihu.com/p/21107252)
