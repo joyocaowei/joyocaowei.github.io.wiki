@@ -7,16 +7,16 @@
 
 - Cao, Wei/male/1988
 - Bachelor/Hangzhou Dianzi University
-- professional experience: 4 years
+- professional experience: 7 years
 - Blog: http://joyocaowei.github.io
 
 ### SUMMARY OF PROFESSIONAL EXPERIENCE
 
-4 years of professional experience as application developer, strong in enterprise application development. This experience includes software development with various platforms like dataStage, database like Oracle, operations system like Solaris and application development tools like Eclipse, also able to coding using Bash(skilled), java, c, python etc..
+7 years of professional experience as application developer, strong in enterprise application development. This experience includes software development with various platforms like dataStage, database like Oracle, operations system like Solaris, linux and application development tools like Eclipse, also able to coding using Bash(skilled), java, javascript, framework like ReactJS etc..
 
 ### WORK EXPERIENCE
 
-#### **Hengtian** (2010/12 - now)
+#### **Hengtian** (2010/12 - 2015/04)
 
 ##### Consultant in State Street(hangzhou) - form 2012/05
 *ETL DEV*
