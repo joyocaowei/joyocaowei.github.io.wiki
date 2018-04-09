@@ -25,6 +25,7 @@ With this project, it makes me to better understand javascript and java language
 ***GTH Project*** (2016/01 - 2017/03)
 
 Maintain GTH project
+File processing, Message Processing, Transformation and so on
 
 ***ETL DEV*** (2012/05 - 2016/01)
 
