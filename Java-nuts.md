@@ -7,3 +7,6 @@
 3. [transient](http://stackoverflow.com/questions/910374/why-does-java-have-transient-fields)关键字
 
    > The `transient` keyword in Java is used to indicate that a field should not be serialized.
+4. **Java8**
+
+   >[Java 8的新特性](https://www.jianshu.com/p/5b800057f2d8)
