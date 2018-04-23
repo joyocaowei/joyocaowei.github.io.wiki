@@ -13,3 +13,8 @@
    >Java 8 in Action - book  
    >[跟上Java8 - 知乎专栏](https://zhuanlan.zhihu.com/java8)  
    >[Java 8 中的 Streams API 详解](https://www.ibm.com/developerworks/cn/java/j-lo-java8streamapi/)
+
+5. Servlet
+   >[Java Servlet工作原理](http://www.importnew.com/17025.html) [英文](https://stackoverflow.com/questions/3106452/how-do-servlets-work-instantiation-sessions-shared-variables-and-multithreadi)  
+   >[Complete Java Servlets Tutorial](http://www.importnew.com/14621.html) [英文](https://howtodoinjava.com/servlets/complete-java-servlets-tutorial/)  
+   >
