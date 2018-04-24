@@ -65,7 +65,6 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Network
 - [HTTP - Hypertext Transfer Protocol](http://www.w3.org/Protocols/)
-  - [HTTP下午茶](http://book.haoduoshipin.com/tealeaf-http/)
   - [HTTP权威指南](http://book.douban.com/subject/10746113/)
 - TCP/IP
   - [TCP/IP详解 卷Ⅰ]
@@ -75,10 +74,10 @@ Welcome to the joyocaowei.github.io wiki!
 - APUE 3E(unix环境高级编程)
 - How Linux Works, 2nd edition
 - Understanding the Linux Kernel
-- Ubuntu desktop 14.04
 
 ### DataBase
 - DataBase System Concepts 6th
+- Oracle PLSQL Programming
 
 ### English
 - [The Elements of Style](http://www.crockford.com/wrrrld/style.html)
@@ -90,6 +89,8 @@ Welcome to the joyocaowei.github.io wiki!
 [stackoverflow](http://stackoverflow.com/)
 
 [programmerinterview](http://www.programmerinterview.com/)
+
+[Hacker News](https://news.ycombinator.com/)
 
 [1]: https://google-styleguide.googlecode.com/svn/trunk/shell.xml
 [3]: http://zhengkun.info/2014/10/09/git_usage.html
