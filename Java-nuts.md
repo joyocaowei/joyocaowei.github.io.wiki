@@ -18,3 +18,6 @@
    >[Java Servlet工作原理](http://www.importnew.com/17025.html) [英文](https://stackoverflow.com/questions/3106452/how-do-servlets-work-instantiation-sessions-shared-variables-and-multithreadi)  
    >[Complete Java Servlets Tutorial](http://www.importnew.com/14621.html) [英文](https://howtodoinjava.com/servlets/complete-java-servlets-tutorial/)  
    >
+
+6. Spring MVC
+   >[How Spring Web MVC Really Works](https://stackify.com/spring-mvc/)
