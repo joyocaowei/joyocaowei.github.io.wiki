@@ -34,6 +34,31 @@ bash-3.2$ array[3]=four
 bash-3.2$ echo ${array[*]}
 one two three four
 ```
+#### SFTP
+
+```bash
+# 使用端口进行连接
+sftp -P remote_port remote_user@remote_host
+
+# 从远程服务器拉取文件
+get /path/remotefile
+get -r remoteDirectory
+
+# 上传本地文件到服务器
+put local_file
+
+mkdir folderName  # 如果远程服务器上不存在目录，需要先创建
+put -r folderName
+
+# 查看远程服务器目录内容
+ls
+
+# 查看本地目录内容
+lls
+
+# 执行本地shell命令
+![command]
+```
 
 #### others
 
