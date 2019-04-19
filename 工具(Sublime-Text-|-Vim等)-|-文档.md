@@ -2,6 +2,8 @@
 
 [shadowsocks + Vultr](https://www.flyzy2005.cn/tech/build-shadowsocks-on-vps/)
 
+[Android APK](https://github.com/shadowsocks/shadowsocks-android/releases)
+
 ### 网络工具和文档
 
 1. http://asciiflow.com/
