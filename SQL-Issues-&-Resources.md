@@ -16,6 +16,7 @@ to_date的使用: `select to_date(to_char(sysdate,'yyyy-mm-dd'),'yyyy-mm-dd') fr
 1. How To View Data Files in the Current Database?  
    `SELECT TABLESPACE_NAME, FILE_NAME, BYTES FROM DBA_DATA_FILES;`
 2. [Displays Space Usage for Each Datafile](http://www.oracle-wiki.net/startsqldisplayspcusgdf)
+
    ``` sql
    --
    -- Displays Space Usage for Each Datafile.
@@ -49,8 +50,7 @@ to_date的使用: `select to_date(to_char(sysdate,'yyyy-mm-dd'),'yyyy-mm-dd') fr
             df.file_name
    /
    ```
-3a. Increase TABLESPACE
-
+3. Increase TABLESPACE  
     ``` sql
     ALTER TABLESPACE <yourtable>
     ADD DATAFILE '/somewhere/somefile' 
@@ -58,8 +58,8 @@ to_date的使用: `select to_date(to_char(sysdate,'yyyy-mm-dd'),'yyyy-mm-dd') fr
     AUTOEXTEND ON NEXT 4M
     MAXSIZE 1G;
     ```
-3b. [Shink Table](http://laurenthinoul.com/how-to-fix-ora-01654-unable-to-extend-index-in-tablespace/)
 
+4. [Shink Table](http://laurenthinoul.com/how-to-fix-ora-01654-unable-to-extend-index-in-tablespace/)  
     ``` sql
     alter table <tablename> enable row movement;
     alter table <tablename> shrink space;
@@ -68,8 +68,7 @@ to_date的使用: `select to_date(to_char(sysdate,'yyyy-mm-dd'),'yyyy-mm-dd') fr
     analyze table <tablename> compute statistics;
     commit;
     ```
-3c. Resize Datafile
-
+5. Resize Datafile  
     `ALTER DATABASE DATAFILE '/somewhere/somefile' RESIZE 200M;`
 
 [Managing Data Files and Temp Files](http://docs.oracle.com/cd/E11882_01/server.112/e25494/dfiles.htm#ADMIN012)
