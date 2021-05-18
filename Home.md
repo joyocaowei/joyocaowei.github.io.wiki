@@ -2,7 +2,7 @@ Welcome to the joyocaowei.github.io wiki!
 
 **感觉需要梳理一下自己的知识系统，包括学习计划，这样学习的目的性会强一点。**
 
-### Programming-Languge
+### Programming-Language
 - Linux/shell
   - [Google's Shell Style Guide][1]
   - [Java 程序员眼中的 Linux](https://github.com/judasn/Linux-Tutorial)
@@ -16,21 +16,17 @@ Welcome to the joyocaowei.github.io wiki!
   - **The AWK Programming Language.pdf**
   - shell十三问(ChinaUnix 精华帖)
 
-- Perl
-  - [Learn Perl in about 2 hours 30 minutes](http://qntm.org/files/perl/perl.html)
-
-- Lisp/Haskell
+- Lisp
   - [SICP](http://mitpress.mit.edu/sicp/)
   - The Implementation of Functional Programming Languages
   - [The Little Schemer](http://www.ccs.neu.edu/home/matthias/BTLS/)
   - [Ditro blog](http://deathking.github.io/)
   - [ANSI Common Lisp中文版](http://acl.readthedocs.org/en/latest/zhCN/index.html)
-  - [Real World Haskell 中文版](http://cnhaskell.com/)
 
 - Python
   - [Full Stack Python](https://www.fullstackpython.com/)
   - [The Hitchhiker’s Guide to Python!](http://docs.python-guide.org/en/latest/)
-  - [Problem Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
+  - [Problem-Solving with Algorithms and Data Structures](http://interactivepython.org/courselib/static/pythonds/index.html)
   - [The Python Challenge](http://www.pythonchallenge.com/)
   - [Pygame](http://www.pygame.org/wiki/tutorials)
   - [Python练习册](https://github.com/Yixiaohan/show-me-the-code)
@@ -56,13 +52,14 @@ Welcome to the joyocaowei.github.io wiki!
 
 ### Dev-Tools
 - Vim
-- Sublime Text 3
+- VS Code
 - Git
   - [GotGitHub](http://www.worldhello.net/gotgithub/index.html)
   - [Git 常用命令用法：程序员的场景][3]
   - [Pro Git 2nd](http://git-scm.com/book/en/v2)
 
 ### Network
+- 计算机网络(自顶向下方法)
 - [HTTP - Hypertext Transfer Protocol](http://www.w3.org/Protocols/)
   - [HTTP权威指南](http://book.douban.com/subject/10746113/)
 - TCP/IP
@@ -75,7 +72,7 @@ Welcome to the joyocaowei.github.io wiki!
 - Understanding the Linux Kernel
 
 ### DataBase
-- DataBase System Concepts 6th
+- Database System Concepts 6th
 - Oracle PLSQL Programming
 
 ### English
